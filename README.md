@@ -1,5 +1,21 @@
 # ZoneCosmeticos
 
+## Current version / Versión actual: 1.12.5
+
+### English
+
+Use this build on both sides. The dedicated server requires ZoneCore and can use ZoneCrates for the wallet. Since 1.12.4 it also includes the updated integration for shop cosmetic kits.
+
+### Español
+
+Usa esta compilación en ambos lados. El servidor dedicado requiere ZoneCore y puede usar la cartera de ZoneCrates. Desde la 1.12.4 incluye la integración actualizada de kits cosméticos de la tienda.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738048/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 1.12.2 · Entregas RPG / RPG deliveries
 
 ### Español
@@ -27,7 +43,7 @@ A cosmetic wardrobe with seven categories, preview, purchases, permissions and t
 
 Armario de siete categorías con vista previa, compras, permisos y tres conjuntos. El catálogo estándar reúne 94 entradas, 61 modelos geométricos y 14 estilos de alas.
 
-## Current release / Entrega actual — 2026-11-08
+## Release / Entrega — 2026-11-08
 
 | Side / Lado | Version / Versión |
 |---|---|
